@@ -1,0 +1,4 @@
+interface:
+  display_name: "介護運営指導 要件プロンプト"
+  short_description: "介護運営指導文書へ公式根拠付き要件を入力する"
+  default_prompt: "Use $kaigo-guidance-requirements to fill AI prompts, split requirement rows, and one-source citations for a介護運営指導 spreadsheet."
