@@ -5,6 +5,9 @@ Use these stable public pages before using direct PDF URLs. Match the row's requ
 | Topic | Preferred URL | Use for |
 | --- | --- | --- |
 | 運営指導全般・確認文書・人員/設備/運営基準 | https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/service/index_00001.html | 平面図、重要事項説明、契約、計画、記録、勤務体制、運営規程、指定申請、自主点検 |
+| 障害福祉サービス等・人員/設備/運営基準 | https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/service/index.html | 障害福祉の重要事項説明、契約、計画、記録、勤務体制、運営規程、指定申請、自主点検 |
+| 障害福祉サービス等の管理者向け情報 | https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/kanriseibi/index.html | 障害福祉の運営指導、業務管理体制、情報公表、事業者向け通知 |
+| 障害福祉サービス等報酬改定・請求 | https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000202214_00009.html | 障害福祉の請求、加算、減算、実績記録票、算定根拠 |
 | 介護サービス関係Q&A・報酬/加算/請求 | https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/qa/index.html | 請求、加算、国保連、提供記録と算定根拠、資格・研修のQ&A確認 |
 | 事故・リスクマネジメント | https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/boushi/kaigo_jiko.html | 事故対応、ヒヤリハット、再発防止、損害賠償保険、緊急時対応 |
 | 業務継続計画 BCP | https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/douga_00002.html | BCP、災害・感染症時の事業継続、BCP研修・訓練、備蓄、安否確認 |
